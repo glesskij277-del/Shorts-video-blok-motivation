@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shorts Blocker Settings</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="options-shell">
+      <section class="options-panel">
+        <div class="hero-row">
+          <div>
+            <p class="eyebrow" id="eyebrow"></p>
+            <h1 class="headline" id="headline"></h1>
+            <p class="subtitle" id="subtitle"></p>
+          </div>
+
+          <div class="hero-meta">
+            <div class="stat-card">
+              <span class="stat-label" id="timerLabel"></span>
+              <strong class="stat-value" id="timerValue"></strong>
+            </div>
+            <div class="language-bar">
+              <span class="language-label" id="languageLabel"></span>
+              <div class="language-switcher" id="languageSwitcher" role="group" aria-label="Language switcher">
+                <button type="button" data-lang="ru">RU</button>
+                <button type="button" data-lang="en">EN</button>
+                <button type="button" data-lang="es">ES</button>
+                <button type="button" data-lang="de">DE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="targetsContainer"></div>
+
+        <div class="footer-row">
+          <p class="footer-note" id="footerNote"></p>
+          <button class="reset-button" id="resetButton" type="button"></button>
+        </div>
+
+        <section class="phrases-panel">
+          <div class="phrases-header">
+            <div>
+              <p class="section-eyebrow" id="phrasesEyebrow"></p>
+              <h2 class="section-headline" id="phrasesHeadline"></h2>
+            </div>
+            <p class="phrases-meta" id="phrasesMeta"></p>
+          </div>
+
+          <p class="section-subtitle" id="phrasesSubtitle"></p>
+
+          <label class="textarea-label" for="phrasesTextarea" id="phrasesLabel"></label>
+          <textarea class="phrases-textarea" id="phrasesTextarea" spellcheck="false"></textarea>
+          <p class="phrases-hint" id="phrasesHint"></p>
+
+          <div class="phrases-actions">
+            <p class="phrases-status" id="phrasesStatus" aria-live="polite"></p>
+            <div class="phrases-buttons">
+              <button class="secondary-button" id="resetPhrasesButton" type="button"></button>
+              <button class="primary-button" id="savePhrasesButton" type="button"></button>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <template id="targetCardTemplate">
+      <article class="target-card">
+        <div class="toggle-card">
+          <label class="toggle-row">
+            <input class="toggle-input" type="checkbox">
+            <span class="toggle-ui">
+              <span class="toggle-thumb"></span>
+            </span>
+            <span class="target-copy">
+              <span class="target-name"></span>
+              <span class="target-description"></span>
+            </span>
+          </label>
+
+          <div class="timer-row">
+            <div class="timer-copy">
+              <span class="timer-name"></span>
+              <span class="timer-hint"></span>
+            </div>
+            <label class="timer-input-wrap">
+              <input class="timer-input" type="number" min="0" max="60" step="1" inputmode="numeric">
+              <span class="timer-suffix"></span>
+            </label>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="shared.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

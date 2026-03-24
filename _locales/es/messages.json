@@ -1,0 +1,8 @@
+{
+  "extensionName": {
+    "message": "Bloqueador de Shorts"
+  },
+  "extensionDescription": {
+    "message": "Muestra una pantalla de pausa antes de abrir feeds de videos cortos."
+  }
+}
